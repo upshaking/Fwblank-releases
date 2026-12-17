@@ -60,15 +60,15 @@ python tools/check-study-assets.py app/build/outputs/apk/debug/app-debug.apk
 安装包发布在 GitHub Releases。每个版本需要上传两个附件：
 
 - `Fwblank-<版本号>.apk`：使用仓库同一份 `debug.keystore` 签名的安装包（覆盖安装才能保留数据）
-- `update.json`：版本信息，应用通过 `https://github.com/upshaking/Fwblank-releases/releases/latest/download/update.json` 读取，失败时自动尝试 `https://ghfast.top/` 镜像
+- `update.json`：版本信息，应用优先通过国内加速通道 `https://gh-proxy.com/https://github.com/upshaking/Fwblank-releases/releases/latest/download/update.json` 读取，失败时自动尝试 jsDelivr 和 GitHub 直连
 - 源码仓库 `upshaking/Fwblank` 保持私有；安装包和 `update.json` 单独发布在公开的 `upshaking/Fwblank-releases` 仓库，手机不登录 GitHub 也能下载更新
 
 ```json
 {
-  "versionCode": 10,
-  "versionName": "1.7.0",
-  "url": "https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.0.apk",
-  "mirror": "https://ghfast.top/https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.0.apk",
+  "versionCode": 12,
+  "versionName": "1.7.2",
+  "url": "https://gh-proxy.com/https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.2.apk",
+  "mirror": "https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.2.apk",
   "notes": "更新内容说明"
 }
 ```
