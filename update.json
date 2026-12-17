@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7.0",
-  "url": "https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.0.apk",
-  "mirror": "https://ghfast.top/https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.0.apk",
-  "notes": "1. 练习页标题旁加「›」，可直接切换进行中的任务\n2. 新增桌面「Fwblank 继续任务」插件\n3. 新增六级、雅思、托福词库\n4. 自定义词库支持重命名、删除、增删单词\n5. 「我的」页底部增加联系支持开发者 QQ706027439\n6. 启动时自动检查更新，设置里可手动检查"
+  "versionCode": 11,
+  "versionName": "1.7.1",
+  "url": "https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.1.apk",
+  "mirror": "https://ghfast.top/https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.1.apk",
+  "notes": "1. 新增多个本地账户，可在「我的」里切换或新建\n2. 新增账户数据备份与恢复，换手机可导入 JSON 备份\n3. 更新改为强制更新：启动自动检查，发现新版本需更新后才能继续使用"
 }
