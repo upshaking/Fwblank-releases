@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7.1",
-  "url": "https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.1.apk",
-  "mirror": "https://ghfast.top/https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.1.apk",
-  "notes": "1. 新增多个本地账户，可在「我的」里切换或新建\n2. 新增账户数据备份与恢复，换手机可导入 JSON 备份\n3. 更新改为强制更新：启动自动检查，发现新版本需更新后才能继续使用"
+  "versionCode": 12,
+  "versionName": "1.7.2",
+  "url": "https://fwblank-update-1218-1564211937.cos.ap-beijing.myqcloud.com/Fwblank-1.7.2.apk",
+  "mirror": "",
+  "notes": "1. 更新检查和下载改走腾讯云 OSS，国内直连更稳定\n2. 保留本地账户、数据备份恢复和强制更新\n3. GitHub 仅作为备用更新来源"
 }

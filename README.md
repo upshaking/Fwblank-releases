@@ -57,23 +57,23 @@ python tools/check-study-assets.py app/build/outputs/apk/debug/app-debug.apk
 
 ## 版本更新
 
-安装包发布在 GitHub Releases。每个版本需要上传两个附件：
+安装包和更新清单主要放在腾讯云 OSS 桶，每个版本上传两个文件：
 
 - `Fwblank-<版本号>.apk`：使用仓库同一份 `debug.keystore` 签名的安装包（覆盖安装才能保留数据）
-- `update.json`：版本信息，应用通过 `https://github.com/upshaking/Fwblank-releases/releases/latest/download/update.json` 读取，失败时自动尝试 `https://ghfast.top/` 镜像
-- 源码仓库 `upshaking/Fwblank` 保持私有；安装包和 `update.json` 单独发布在公开的 `upshaking/Fwblank-releases` 仓库，手机不登录 GitHub 也能下载更新
+- `update.json`：版本信息，应用优先读取 `https://fwblank-update-1218-1564211937.cos.ap-beijing.myqcloud.com/update.json`，失败时自动尝试 jsDelivr 和 GitHub 直连备用源
+- 源码仓库 `upshaking/Fwblank` 保持私有；GitHub 公开仓库 `upshaking/Fwblank-releases` 作为备用更新源
 
 ```json
 {
-  "versionCode": 10,
-  "versionName": "1.7.0",
-  "url": "https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.0.apk",
-  "mirror": "https://ghfast.top/https://github.com/upshaking/Fwblank-releases/releases/latest/download/Fwblank-1.7.0.apk",
+  "versionCode": 12,
+  "versionName": "1.7.2",
+  "url": "https://fwblank-update-1218-1564211937.cos.ap-beijing.myqcloud.com/Fwblank-1.7.2.apk",
+  "mirror": "",
   "notes": "更新内容说明"
 }
 ```
 
-`versionCode` 大于当前安装版本时应用会弹出不可跳过的强制更新弹窗，不更新无法继续使用。桌面插件、词库、本地账户备份和更新地址都在本机与 GitHub 之间工作，不需要自建服务器。
+`versionCode` 大于当前安装版本时应用会弹出不可跳过的强制更新弹窗，不更新无法继续使用。桌面插件、词库、本地账户备份和更新地址都在本机、腾讯云 OSS 与 GitHub 备用源之间工作，不需要自建服务器。
 
 ## 词表来源
 
