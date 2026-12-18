@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.7.2",
-  "url": "https://fwblank-update-1218-1564211937.cos.ap-beijing.myqcloud.com/Fwblank-1.7.2.apk",
+  "versionCode": 14,
+  "versionName": "1.8.0",
+  "url": "https://wwaum.lanzoum.com/iJUKS4k6hyqd",
   "mirror": "",
-  "notes": "1. 更新检查和下载改走腾讯云 OSS，国内直连更稳定\n2. 保留本地账户、数据备份恢复和强制更新\n3. GitHub 仅作为备用更新来源"
+  "notes": "1. 新增熟义模式：看单词四选一选中文释义，作答后展开音标、释义、例句和四个操作\n2. 刷词模式排版重做：卡片撑满页面，字号和间距放大\n3. 刷题模式长按错误选项或题干单词不再提供加入复习\n4. 打开蓝奏云页面后输入提取码 1dh6 下载 APK"
 }
