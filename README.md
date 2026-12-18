@@ -58,19 +58,19 @@ python tools/check-study-assets.py app/build/outputs/apk/debug/app-debug.apk
 
 ## 版本更新
 
-安装包和更新清单主要放在腾讯云 OSS 桶，每个版本上传两个文件：
+安装包放在蓝奏云分享页，更新清单放在腾讯云 OSS 桶：
 
-- `Fwblank-<版本号>.apk`：使用仓库同一份 `debug.keystore` 签名的安装包（覆盖安装才能保留数据）
+- `Fwblank-<版本号>.apk`：使用同一份 `debug.keystore` 签名的安装包（覆盖安装才能保留数据），上传到蓝奏云后把分享链接写进 `update.json`
 - `update.json`：版本信息，应用优先读取 `https://fwblank-update-1218-1564211937.cos.ap-beijing.myqcloud.com/update.json`，失败时自动尝试 jsDelivr 和 GitHub 直连备用源
 - 源码仓库 `upshaking/Fwblank` 保持私有；GitHub 公开仓库 `upshaking/Fwblank-releases` 作为备用更新源
 
 ```json
 {
-  "versionCode": 12,
-  "versionName": "1.7.2",
-  "url": "https://fwblank-update-1218-1564211937.cos.ap-beijing.myqcloud.com/Fwblank-1.7.2.apk",
+  "versionCode": 15,
+  "versionName": "1.8.1",
+  "url": "https://wwaum.lanzoum.com/iJUKS4k6hyqd",
   "mirror": "",
-  "notes": "更新内容说明"
+  "notes": "更新内容说明（蓝奏云提取码 1dh6）"
 }
 ```
 
